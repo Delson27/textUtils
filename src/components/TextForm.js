@@ -115,11 +115,7 @@ export default function TextForm(props) {
       </div>
       <div className="container my-3">
         <h2>Preview</h2>
-        <p>
-          {text.length > 0
-            ? text
-            : "Enter something in the above text area to preview"}
-        </p>
+        <p>{text.length > 0 ? text : "Nothing to preview!"}</p>
       </div>
     </div>
   );
